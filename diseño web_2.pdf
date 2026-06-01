@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body { background: black; color: white; text-align: center; font-family: sans-serif; }
+.logo-joc { font-size: 50px; font-weight: bold; margin: 0; }
+.logo-sport { color: yellow; font-size: 30px; margin: 0; }
+.bienvenida { margin: 20px 0; }
+.transmision { width: 80%; height: 200px; border: 3px solid yellow; margin: 20px auto; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; }
+.galeria { display: flex; justify-content: center; gap: 10px; }
+.caja { width: 150px; height: 100px; border: 2px solid yellow; display: flex; align-items: center; justify-content: center; }
+.footer { background: yellow; color: black; padding: 10px; margin-top: 30px; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<h1 class="logo-joc">JOC</h1>
+<p class="logo-sport">Sport Media</p>
+
+<div class="bienvenida">¡Bienvenidos a la mejor experiencia deportiva!</div>
+
+<div class="transmision">EN VIVO - TRANSMISIÓN PRINCIPAL</div>
+
+<div class="galeria">
+  <div class="caja">BALONCESTO</div>
+  <div class="caja">WATERPOLO</div>
+  <div class="caja">ANÁLISIS</div>
+  <div class="caja">BASEBALL</div>
+</div>
+
+<div class="footer">
+  E-mail: jocsportmedia@gmail.com | Tel: 787-571-3082
+</div>
+
+</body>
+</html>
